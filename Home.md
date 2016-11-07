@@ -31,8 +31,8 @@ Prerequisite : Docker
         --net="host" -t tenforce/virtuoso `
  
 * Pull and Run a askomics/askomics image 
-    docker pull askomics/askomics;
-    docker run -d --net="host" -p 6543:6543 -t askomics/askomics virtuoso prod
+    * `docker pull askomics/askomics;`
+    * `docker run -d --net="host" -p 6543:6543 -t askomics/askomics virtuoso prod`
 
 - Askomics Web : http://localhost:6543/
 - Tenforce Virtuoso : http://localhost:8890/sparql
