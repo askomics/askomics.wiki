@@ -16,8 +16,8 @@ Your local triplestore (Tenforce Virtuoso) can be reach on http://localhost:8890
 Prerequisite : Docker 
 
 * Pull and Run a tenforce/virtuoso image  
-    docker pull tenforce/virtuoso;
-    docker run -d --name virtuoso -p 8890:8890 -p 1111:1111  \
+    * `docker pull tenforce/virtuoso;`
+    * `docker run -d --name virtuoso -p 8890:8890 -p 1111:1111  \
         -e VIRT_Parameters_DirsAllowed="/data,/data/dumps,., /usr/local/virtuoso-opensource/share/virtuoso/vad" \
         -e VIRT_Parameters_TN_MAX_memory=4000000000 \
         -e VIRT_SPARQL_ResultSetMaxRows=100000 \
@@ -28,7 +28,7 @@ Prerequisite : Docker
         -e DBA_PASSWORD=dba \
         -e SPARQL_UPDATE=true \
         -e DEFAULT_GRAPH=http://localhost:8890/DAV \
-        --net="host" -t tenforce/virtuoso
+        --net="host" -t tenforce/virtuoso `
  
 * Pull and Run a askomics/askomics image 
     docker pull askomics/askomics;
