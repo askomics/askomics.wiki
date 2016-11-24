@@ -1,8 +1,8 @@
 # AskOmics - Visual SPARQL query builder for an Biological RDF database
 
 # Table of Contents
-1. [Installation](##Installation)
-2. [Confiuration](##Confiuration)
+1. [Installation](#Installation)
+2. [Configuration](#Configuration)
 
 ##  Installation
 
@@ -40,3 +40,5 @@ Prerequisite : Docker
 
 - Askomics Web : http://localhost:6543/
 - Tenforce Virtuoso : http://localhost:8890/sparql
+
+##  Configuration
