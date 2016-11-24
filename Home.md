@@ -1,9 +1,5 @@
 # AskOmics - Visual SPARQL query builder for an Biological RDF database
 
-# Table of Contents
-1. [Installation](#Installation)
-2. [Configuration](#Configuration)
-
 ##  Installation
 
 ### Windows users 
