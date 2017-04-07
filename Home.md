@@ -17,7 +17,7 @@ You can change settings of theses url with env var defined inside the docker-com
 
 ### Genostack Genouest Account
 
-* create a VM on https://genostack.genouest.org
+* create an instance on https://genostack.genouest.org with Debian and Docker (or install it).
 <pre>
 
 # update /etc/hosts file to reach theses urls:
