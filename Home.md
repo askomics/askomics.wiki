@@ -24,4 +24,24 @@ Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-su
 Askomics is available on http://localhost/askomics, virtuoso http://localhost/virtuoso
 You can change settings of theses url with env var defined inside the docker-compose.yml file.
 
+Genostack Genouest Account
+
+* create a VM on https://genostack.genouest.org
+<pre>
+
+# update /etc/hosts file to reach theses urls:
+# => http://openstack-192-168-XXX-XXX.genouest.org/askomics
+# => http://openstack-192-168-XXX-XXX.genouest.org/virtuoso
+
+export MYIP=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");print a[2]}')
+export MYIP2=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");gsub("\\.","-",a[2]);print a[2]}')
+echo "${MYIP} openstack-${MYIP2}.genouest.org" >> /etc/hosts
+
+wget https://github.com/askomics/askomics-docker-compose/archive/master.zip
+apt-get install unzip
+unzip master.zip
+cd askomics-docker-compose-master/virtuoso
+docker-compose up -d
+</pre>
+
 ##  Configuration
