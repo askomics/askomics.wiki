@@ -36,12 +36,7 @@ apt-get install unzip
 unzip master.zip
 cd askomics-docker-compose-master/virtuoso
 docker-compose up -d
-
-
 </pre>
-
-
-
 
 ### Windows users (old AskOmics version)
 Prerequisite : [Oracle VM VirtualBox](https://www.virtualbox.org/)
