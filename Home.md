@@ -2,15 +2,6 @@
 
 ##  Installation
 
-### Windows users 
-Prerequisite : [Oracle VM VirtualBox](https://www.virtualbox.org/)
-
-Download the lastest askomics version on http://bipaa.genouest.org/data/public/askomics/, import it on VirtualBox.
-and just run the VM. 
-
-Go to http://localhost:6543/ with your preferred browser to start an AskOmics session.
-Your local triplestore (Tenforce Virtuoso) can be reach on http://localhost:8890/sparql
-
 ### Linux users
 
 Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-support-matrix), [Docker-compose](https://docs.docker.com/compose/install/) 
@@ -37,11 +28,28 @@ export MYIP=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");print a[2]}')
 export MYIP2=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");gsub("\\.","-",a[2]);print a[2]}')
 echo "${MYIP} openstack-${MYIP2}.genouest.org" >> /etc/hosts
 
+# Get URL
+echo "http://openstack-${MYIP2}.genouest.org/askomics"
+
 wget https://github.com/askomics/askomics-docker-compose/archive/master.zip
 apt-get install unzip
 unzip master.zip
 cd askomics-docker-compose-master/virtuoso
 docker-compose up -d
+
+
 </pre>
+
+
+
+
+### Windows users (old AskOmics version)
+Prerequisite : [Oracle VM VirtualBox](https://www.virtualbox.org/)
+
+Download the lastest askomics version on http://bipaa.genouest.org/data/public/askomics/, import it on VirtualBox.
+and just run the VM. 
+
+Go to http://localhost:6543/ with your preferred browser to start an AskOmics session.
+Your local triplestore (Tenforce Virtuoso) can be reach on http://localhost:8890/sparql
 
 ##  Configuration
