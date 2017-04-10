@@ -63,7 +63,20 @@ Your local triplestore (Tenforce Virtuoso) can be reach on http://localhost:8890
 ```
 
 ### Useful commands
-French keyboard
+
+French keyboard using VirtualBox interface
 ```
 sudo loadkeys fr
+
+```
+
+ssh connexion using terminal
+```
+ssh -p3022 -Y askomics@127.0.0.1 
+```
+
+### Docker services
+
+```
+cd /askomics-docker-compose-master/virtuoso
 ```
