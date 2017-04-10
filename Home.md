@@ -12,12 +12,15 @@ Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-su
 
 #### Run services
 ``` 
-docker-compose up -d to launch askomics/virtuoso/nginx services
+docker-compose up -d 
 ```
 #### Stop services
 ``` 
 docker-compose down to stop services
 ``` 
+http://localhost/askomics
+
+http://localhost/virtuoqo
 
 Askomics is available on http://localhost/askomics, virtuoso http://localhost/virtuoso
 You can change settings of theses url with env var defined inside the docker-compose.yml file.
