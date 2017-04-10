@@ -49,6 +49,11 @@ cd askomics-docker-compose-master/virtuoso
 docker-compose up -d
 </pre>
 
+#### Services
+
+http://openstack-192-168-XXX-XXX.genouest.org/askomics/
+http://openstack-192-168-XXX-XXX.genouest.org/virtuoso
+
 ### Windows users (old AskOmics version)
 Prerequisite : [Oracle VM VirtualBox](https://www.virtualbox.org/)
 
