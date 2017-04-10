@@ -9,8 +9,15 @@ Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-su
 * download the [askomics-docker-compose](https://github.com/askomics/askomics-docker-compose/archive/master.zip) archive
 * unzip master.zip 
 * cd askomics-docker-compose/virtuoso
-* docker-compose up -d to launch askomics/virtuoso/nginx services
-* docker-compose down to stop services
+
+#### Run services
+``` 
+docker-compose up -d to launch askomics/virtuoso/nginx services
+```
+#### Stop services
+``` 
+docker-compose down to stop services
+``` 
 
 Askomics is available on http://localhost/askomics, virtuoso http://localhost/virtuoso
 You can change settings of theses url with env var defined inside the docker-compose.yml file.
@@ -49,3 +56,14 @@ Go to http://localhost:6543/ with your preferred browser to start an AskOmics se
 Your local triplestore (Tenforce Virtuoso) can be reach on http://localhost:8890/sparql
 
 ##  Configuration
+### Login in VM
+```
+>login:askomics
+>password:askomics
+```
+
+### Useful commands
+French keyboard
+```
+sudo loadkeys fr
+```
