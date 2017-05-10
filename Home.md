@@ -10,9 +10,13 @@ Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-su
 * unzip master.zip 
 * cd askomics-docker-compose/virtuoso
 
-#### Run services
+#### Update local images
 ``` 
 docker-compose pull
+```
+
+#### Run services
+``` 
 docker-compose up -d 
 ```
 #### Stop services
