@@ -12,12 +12,16 @@ Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-su
 
 #### Run services
 ``` 
+docker-compose pull
 docker-compose up -d 
 ```
 #### Stop services
 ``` 
 docker-compose down to stop services
 ``` 
+
+####
+
 http://localhost/askomics
 
 http://localhost/virtuoqo
