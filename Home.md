@@ -7,7 +7,7 @@
 Prerequisite : [Docker](https://docs.docker.com/engine/installation/#platform-support-matrix), [Docker-compose](https://docs.docker.com/compose/install/) 
 
 * download the [askomics-docker-compose](https://github.com/askomics/askomics-docker-compose/archive/master.zip) archive
-* unzip master.zip 
+* unzip askomics-docker-compose-master.zip 
 * cd askomics-docker-compose/virtuoso
 
 #### Update local images
