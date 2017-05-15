@@ -29,7 +29,7 @@ to stop services
 
 http://localhost/askomics
 
-http://localhost/virtuoqo
+http://localhost/virtuoso
 
 Askomics is available on http://localhost/askomics, virtuoso http://localhost/virtuoso
 You can change settings of theses url with env var defined inside the docker-compose.yml file.
