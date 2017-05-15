@@ -21,8 +21,9 @@ docker-compose up -d
 ```
 #### Stop services
 ``` 
-docker-compose down to stop services
-``` 
+docker-compose down
+```  
+to stop services
 
 ####
 
