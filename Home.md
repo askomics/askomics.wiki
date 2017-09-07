@@ -51,6 +51,7 @@ echo "${MYIP} openstack-${MYIP2}.genouest.org" >> /etc/hosts
 # Get URL
 echo "http://openstack-${MYIP2}.genouest.org/askomics"
 
+apt-get update && apt-get install git
 git clone https://github.com/askomics/askomics-docker-compose
 cd askomics-docker-compose-master/virtuoso
 docker-compose up -d
