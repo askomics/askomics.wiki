@@ -53,7 +53,7 @@ echo "http://openstack-${MYIP2}.genouest.org/askomics"
 
 apt-get update && apt-get install git
 git clone https://github.com/askomics/askomics-docker-compose
-cd askomics-docker-compose-master/virtuoso
+cd askomics-docker-compose/virtuoso
 docker-compose up -d
 </pre>
 ### Windows users (old AskOmics version)
