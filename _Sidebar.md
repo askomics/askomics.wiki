@@ -1,8 +1,12 @@
 # Table of Contents
 1. [Deployment](https://github.com/askomics/askomics/wiki/Deployment)
     - [Manual installation](https://github.com/askomics/askomics/wiki/Deployment#manual-installation)
-    - [Deployment with docker and docker-compose](https://github.com/askomics/askomics/wiki/Deployment#https://github.com/askomics/askomics/wiki/Deployment#deployment-with-docker-and-docker-compose)
+    - [Deployment with docker and docker-compose](https://github.com/askomics/askomics/wiki/Deployment#deployment-with-docker-and-docker-compose)
 2. [Usage](https://github.com/askomics/askomics/wiki/Usage)
+    - [Create an account](https://github.com/askomics/askomics/wiki/Usage#create-an-account)
+    - [Upload your data](https://github.com/askomics/askomics/wiki/Usage#upload-your-data)
+    - [Query your data](https://github.com/askomics/askomics/wiki/Usage#query-your-data)
+    - [Connect with a Galaxy account](https://github.com/askomics/askomics/wiki/Usage#connect-with-a-galaxy-accouont)
 3. [Developper documentation](https://github.com/askomics/askomics/wiki/Developper-documentation)
 
 
