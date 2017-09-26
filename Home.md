@@ -90,3 +90,16 @@ ssh -p3022 -Y askomics@127.0.0.1
 ```
 cd /askomics-docker-compose-master/virtuoso
 ```
+
+
+## Using AskOmics with Galaxy
+
+An AskOmics user can conect to his account a Galaxy account in order to get his Galaxy history, and send the result of his queries into the Galaxy History.
+
+For this, you need a Galaxy account on any Galaxy server. Get your Galaxy API key (in Galaxy: user > preferences > manage API key) and enter it with the URL of the galaxy server in AskOmics (account managment > Galaxy account).
+
+If you wan't to deploy you own Galaxy instance, see the following links
+
+- [Manual installation](https://www.galaxyproject.org/admin/get-galaxy/)
+- [Installation with Docker](https://github.com/bgruening/docker-galaxy-stable)
+
