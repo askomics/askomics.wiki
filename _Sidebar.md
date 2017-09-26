@@ -1,4 +1,10 @@
 # Table of Contents
-1. [Installation](#installation)
-2. [Configuration](#configuration)
-3. [Using AskOmics with Galaxy](#using-askomics-with-galaxy)
+1. [Deployment](https://github.com/askomics/askomics/wiki/Deployment)
+    - [Manual installation](https://github.com/askomics/askomics/wiki/Deployment#manual-installation)
+    - [Deployment with docker and docker-compose](https://github.com/askomics/askomics/wiki/Deployment#Deployment-with-docker-and-docker-compose)
+2. [Usage](https://github.com/askomics/askomics/wiki/Usage)
+3. [Developper documentation](https://github.com/askomics/askomics/wiki/Developper-documentation)
+
+
+
+
