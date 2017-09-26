@@ -1,0 +1,31 @@
+# Create an account
+
+# Upload your data
+
+# Query your data
+
+# Connect with a Galaxy account
+
+## Use AskOmics with Galaxy
+
+Connecting a Galaxy account to AskOmics allow you to get your Galaxy datasets, and send the result of your queries into your Galaxy history.
+
+### Enter your Galaxy API key
+
+To use AskOmics with Galaxy, get your Galaxy API key (User > Preferences > Manage API key) and enter it into AskOmics (User managment > Galaxy account) with the Galaxy URL.
+
+### Upload data from Galaxy
+
+On AskOmics, go to the uplaod page and click on the `Upload from Galaxy` button. Then, choose wich history you want to use, and the datasets. The datasets are uploaded to AskOmics and can be used as an AskOmics dataset.
+
+### Send a result to Galaxy
+
+On the job pages, you have a button to send a dataset into the most recently used history.
+
+### Send a json query to Galaxy
+
+On the query graph page, use the file dropdown button to send the json query into the most recently used history
+
+### Get a json query from Galaxy
+
+From the start point page, click on the `Load query from galaxy` button to get a json query from Galaxy
