@@ -1,3 +1,8 @@
+# AskOmics Website
+
+Keep looking the [AskOmics website](https://askomics.github.io) to be up to date.
+
+
 # Table of Contents
 1. [Deployment](https://github.com/askomics/askomics/wiki/Deployment)
     - [Manual installation](https://github.com/askomics/askomics/wiki/Deployment#manual-installation)
