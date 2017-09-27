@@ -8,7 +8,8 @@
     - [Query your data](https://github.com/askomics/askomics/wiki/Usage#query-your-data)
     - [Connect with a Galaxy account](https://github.com/askomics/askomics/wiki/Usage#connect-with-a-galaxy-accouont)
 3. [Developper documentation](https://github.com/askomics/askomics/wiki/Developper-documentation)
-
+    - [Installation](https://github.com/askomics/askomics/wiki/Developper-documentation#installation)
+    - [Contributing](https://github.com/askomics/askomics/wiki/Developper-documentation#contributing)
 
 
 
