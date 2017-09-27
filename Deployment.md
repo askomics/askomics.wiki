@@ -22,16 +22,24 @@ and one of the following triplesore
 
 Download the latest stable version of AskOmics [here](https://github.com/askomics/askomics/releases)
 
-Untar the archive
+Untar the archive en cd into the directory
 
 ```bash
 tar -xf xx.xx.tar.gz
+cd askomics
 ```
 
-cd into the askomics directory, and launch the start script
+Or clone the AskOmics repository and checkout the latest version
 
 ```bash
+git clone https://github.com/askomics/askomics.git
 cd askomics
+git checkout 17.08 # For 17.08 version
+```
+
+Launch the start script
+
+```bash
 ./startAskomics.sh -d prod -t <triplestore>
 ```
 
@@ -56,11 +64,13 @@ Download the [askomics-docker-compose](https://github.com/askomics/askomics-dock
 tar -xf askomics-docker-compose-master.tar.gz
 ```
 
-Choose which service you want to deploy. for example, for AskOmics + Virtuoso + nginx + postfix, got to the virtuoso directory
+Choose which services you want to deploy. for example, for AskOmics + Virtuoso + nginx + postfix, go to the virtuoso directory
 
 ```bash
 cd askomics-docker-compose/virtuoso
 ```
+
+Edit the `docker-compose.yml` file with your preferences (the memory allowed to virtuoso for example)
 
 Update local images if needed
 
@@ -68,11 +78,7 @@ Update local images if needed
 docker-compose pull
 ```
 
-Lauch the services
-
-cd askomics-docker-compose/virtuoso
-
-Edit the `docker-compose.yml` file with your preference (the memory allowed to virtuoso for example)
+Launch the services
 
 ```bash
 docker-compose up -d
@@ -88,7 +94,7 @@ AskOmics are available on [http://localhost/askomics](http://localhost/askomics)
 
 ## On the Genostack cloud (for Genouest user only)
 
-Create a Debian instance and install docker and docker-compose.
+Create a Debian instance and [install docker and docker-compose](https://docs.docker.com/engine/installation/#platform-support-matrix).
 
 Update `/etc/hosts` to reach the URL of your machine
 
