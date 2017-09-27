@@ -1,6 +1,6 @@
 # AskOmics Website
 
-Keep looking the [AskOmics website](https://askomics.github.io) to be up to date.
+Keep an eye on the [AskOmics website](https://askomics.github.io) to be up to date.
 
 
 # Table of Contents
