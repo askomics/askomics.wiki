@@ -96,21 +96,12 @@ AskOmics are available on [http://localhost/askomics](http://localhost/askomics)
 
 Create a Debian instance and [install docker and docker-compose](https://docs.docker.com/engine/installation/#platform-support-matrix).
 
-Update `/etc/hosts` to reach the URL of your machine
-
-```bash
-export MYIP=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");print a[2]}')
-export MYIP2=$(ifconfig | awk ' $0 ~ "192.168" {split($2,a,":");gsub("\\.","-",a[2]);print a[2]}')
-echo "${MYIP} openstack-${MYIP2}.genouest.org" >> /etc/hosts
-```
-
-Install git, clone the askomics-docker-compose repository and start the services.
+Install git, clone the askomics-docker-compose repository and start the services with the script *genostack-install-env.sh* .
 
 ```bash
 apt-get update && apt-get install git
 git clone https://github.com/askomics/askomics-docker-compose
-cd askomics-docker-compose/virtuoso
-docker-compose up -d
+./askomics-docker-compose/genostack-install-env.sh
 ```
 
 ## On a windows machine
