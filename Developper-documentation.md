@@ -80,3 +80,70 @@ We follow [PEP-8](https://www.python.org/dev/peps/pep-0008/), with particular em
 - Include docstrings on your modules, class and methods
 - Avoid from module import \*. It can cause name collisions that are tedious to track down.
 - Class should be in `CamelCase`, methods and variables in `lowercase_with_underscore`
+
+# Versioning
+
+## askomics repository
+
+The [askomics](https://github.com/askomics/askomics) repository is organised with ...
+
+- master: development branch
+- YY.MM: stable version, YY for the year and MM for the month. For example 17.09.
+
+So when you develop a new functionality, make a pull request on the master branch.
+
+When you want to draft a new release, you have two things to do:
+
+- create a new branch named YY.MM (with the year and month, like 17.09)
+- create a release ([Draft a new release](https://github.com/askomics/askomics/releases/new) button) with this infos:
+    - Tag version: YY.MM
+    - Target: the YY.MM branch
+    - Release title: AskOmics version YY.MM
+    - Description: List of new features or bugfixes bring by this version
+
+## docker-askomics repository
+
+The [docker-askomics](https://github.com/askomics/docker-askomics) have two branch:
+
+- master: get the latest version of AskOmics.
+- nightly: get the master
+
+You have 2 things to do when the new version is ready:
+
+- Change the `ASKOMICS_VERSION="YY.MM"` of the dockerFile to fetch the new YY.MM branch
+- Create a release ([Draft a new release](https://github.com/askomics/docker-askomics/releases/new) button) with:
+    - Tag version: YY.MM
+    - Target: master branch
+    - Title and description: same as the askomics release
+
+## docker-askomics-ie repository
+
+The [docker-askomics-ie](https://github.com/askomics/docker-askomics-ie) repository is a docker askomics with a triplestore used for the galaxy interactive environment. Change the `ASKOMICS_VERSION="YY.MM"` line to fetch the new version.
+
+## Dockerhub
+
+On [Dockerhub](https://dockerhub.com), the build is automatically triggered when a new tag is created on the docker-askomics repository. So you have nothing to do.
+
+When the build are finished, users can push the docker image with this commands:
+
+
+- `docker pull askomics/askomics`: pull the latest image, corresponding to the latest version
+- `docker pull askomics/askomics:17.09`: pull a specific version of AskOmics
+- `docker pull askomics/askomics:nightly`: pull the development version, with latest functionalities, but potentially unstable.
+
+
+## docker-compose
+
+All the docker-compose file fetch the askomics/askomics image, so you don't need to update them.
+
+## AskOmics Website
+
+Update the AskOmics website by writing a new post to say that a new version is available (See the older post).
+
+## Warn users
+
+When all the previously step are done, warn the users of AskOmics that a new version is available. They have to update it by doing:
+
+- `git checkout YY.MM` if user have installed AskOmics with git
+- `docker pull askomics/askomics` if it's installed using docker
+- `docker-compose pull` if user use docker-compose

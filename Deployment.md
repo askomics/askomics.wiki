@@ -22,7 +22,7 @@ and one of the following triplesore
 
 Download the latest stable version of AskOmics [here](https://github.com/askomics/askomics/releases)
 
-Untar the archive en cd into the directory
+Untar the archive and cd into the directory
 
 ```bash
 tar -xf xx.xx.tar.gz
@@ -54,7 +54,7 @@ AskOmics is available at [http://localhost:6543](http://localhost:6543)
 
 ## dependencies
 
-To deploy AskOmics on your own computer, you will need docker and docker-compose. See [here](https://docs.docker.com/engine/installation/#platform-support-matrix) for installation instruction.
+To deploy AskOmics with docker, you will need docker and docker-compose. See [here](https://docs.docker.com/engine/installation/#platform-support-matrix) for installation instruction.
 
 ## On your own computer
 
@@ -64,13 +64,13 @@ Download the [askomics-docker-compose](https://github.com/askomics/askomics-dock
 tar -xf askomics-docker-compose-master.tar.gz
 ```
 
-Choose which services you want to deploy. for example, for AskOmics + Virtuoso + nginx + postfix, go to the virtuoso directory
+Choose which services you want to deploy. for example, for AskOmics + Virtuoso + nginx + postfix, go to the `virtuoso` directory
 
 ```bash
 cd askomics-docker-compose/virtuoso
 ```
 
-Edit the `docker-compose.yml` file with your preferences (the memory allowed to virtuoso for example)
+Edit the `docker-compose.yml` file to allow more memory to Virtuoso
 
 Update local images if needed
 
@@ -84,15 +84,18 @@ Launch the services
 docker-compose up -d
 ```
 
-To stop the services
+AskOmics are available on [http://localhost/askomics](http://localhost/askomics) and virtuoso at [http://localhost/virtuoso](http://localhost/virtuoso)
+
+Stop the services with
 
 ```bash
 docker-compose down
 ```
 
-AskOmics are available on [http://localhost/askomics](http://localhost/askomics) and virtuoso at [http://localhost/virtuoso](http://localhost/virtuoso)
-
 ## On the Genostack cloud (for Genouest user only)
+
+- [Genouest](https://www.genouest.org/)
+- [Genostack](https://genostack.genouest.org)
 
 Create a Debian instance and [install docker and docker-compose](https://docs.docker.com/engine/installation/#platform-support-matrix).
 
@@ -113,6 +116,8 @@ cd askomics-docker-compose/virtuoso
 docker-compose up -d
 ```
 
+Don't forget to update environment variables in the `docker-compose.yml` to allow more memory to Virtuoso.
+
 ## On a windows machine
 
-If you want to use AskOmics on windows, the best solution is to get rid of windows and install a Linux distribution. If you can't, you can use a Linux virtual machine with virtual box or use docker for windows.
+AskOmics is developed for Linux OS. If you want to use it with Windows, you can use a Linux virtual machine with Virtualbox, or use docker for Windows.
