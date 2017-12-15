@@ -17,11 +17,7 @@ The Administrator integrate data inside public or private graph.
 ## Create an account
 
 The first sign up of an AskOmics instance is the administrator AskOmics website. All other account registrations must be validated by the administrator (this one is notified by email).
-All users can become administrators (action available in an administrator account)
-
-
-
-
+All users can become administrators (action available in an administrator account).
 
 # Upload your data
 
