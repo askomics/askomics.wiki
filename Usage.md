@@ -1,6 +1,31 @@
-# Create an account
+# User management
+
+## Roles and RDF Graph management
+
+Askomics deals with two kinds of users.
+
+- Administratator
+- Classical user
+
+The Administrator integrate data inside public or private graph. 
+
+* Public graphs can be reached by any kind of user.
+* Private graphs are only available for the owner.
+
+**Warning about graph management: Graph access rights only apply through the AskOmics interface. All the graphs (private or public) are accessible if you directly query the SPARQL ENDPOINT**
+
+## Create an account
+
+The first sign up of an AskOmics instance is the administrator AskOmics website. All other account registrations must be validated by the administrator (this one is notified by email).
+All users can become administrators (action available in an administrator account)
+
+
+
+
 
 # Upload your data
+
+## File type
 
 # Query your data
 
