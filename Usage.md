@@ -23,6 +23,13 @@ All users can become administrators (action available in an administrator accoun
 
 ## File type
 
+### TSV/CSV Files
+
+
+### GFF Files
+
+### BED Format
+
 # Query your data
 
 # Connect with a Galaxy account
