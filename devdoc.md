@@ -19,10 +19,13 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 
 ### Key defining in the ini file
 
-| **Key**                | **Description**             | **Sample value**               |
-| askomics.endpoint    |  URL SPARQL endpoint to access to the Local RDF store  | http://localhost:8890/sparql  |
-| askomics.updatepoint |  URL Update protocole endpoint                         |  http://localhost:8890/sparql |
-
+| Key  | Description           | Sample value   |
+| ------------- |:----------------:| -----:|
+| askomics.endpoint| URL SPARQL endpoint to access to the Local RDF store  | http://localhost:8890/sparql |
+| askomics.updatepoint| URL Update protocole endpoint           |   http://localhost:8890/sparql |
+| askomics.fdendpoint |          |    http://localhost:4040/fedx |
+| askomics.fdendpoint |          |    http://localhost:4040/fedx |
+| askomics.fdendpoint |          |    http://localhost:4040/fedx |
 
 # Back-end
 ## Dependencies
@@ -38,4 +41,4 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 # Front-end
 ## Dependencies
 
-# Test
+# Test> 1. * `_****_`
