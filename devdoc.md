@@ -1,9 +1,13 @@
 # Software Architecture
 
 # Code Organization
+  * 
 
 # Back-end
 ## Dependencies
+
+### Job Manager 
+
 
 ## Package
 
@@ -12,3 +16,5 @@
 
 # Front-end
 ## Dependencies
+
+# Test
