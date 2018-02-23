@@ -19,13 +19,13 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 
 ### Key defining in the ini file
 
-| Key  | Description           | Sample value   |
-| ------------- |:----------------:| -----:|
-| askomics.endpoint| URL SPARQL endpoint to access to the Local RDF store  | http://localhost:8890/sparql |
-| askomics.updatepoint| URL Update protocole endpoint           |   http://localhost:8890/sparql |
-| askomics.fdendpoint |          |    http://localhost:4040/fedx |
-| askomics.fdendpoint |          |    http://localhost:4040/fedx |
-| askomics.fdendpoint |          |    http://localhost:4040/fedx |
+| Key  | Description           | Type | Sample value   |
+| ------------- |:----------------:| ----------:|---------------:|
+| askomics.endpoint| URL SPARQL endpoint to access to the Local RDF store  | *url* | http://localhost:8890/sparql |
+| askomics.updatepoint| URL Update protocole endpoint           |  *url* | http://localhost:8890/sparql |
+| askomics.fdendpoint | URL to reach federation engine        |  *url* | http://localhost:4040/fedx |
+| askomics.hack_virtuoso |   attribut for SPARQLwrapper     |  *true or flase* | true |
+| askomics.upload_user_data_method |  data loading method. see [SPARQL 1.1 Update](https://www.w3.org/TR/sparql11-update/ )      | *insert or load*  |  load |
 
 # Back-end
 ## Dependencies
