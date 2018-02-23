@@ -18,8 +18,11 @@ For instance executing AskOmics with with virtuoso are defining in the two file 
 The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virtuoso.ini` configuration file.
 
 ### Key defining in the ini file
-| *Key* | *Description* | *Sample value* |
-| askomics.endpoint |  Local RDF store endpoint | http://localhost:8890/sparql |
+
+| **Key**                | **Description**             | **Sample value**               |
+| askomics.endpoint    |  URL SPARQL endpoint to access to the Local RDF store  | http://localhost:8890/sparql  |
+| askomics.updatepoint |  URL Update protocole endpoint                         |  http://localhost:8890/sparql |
+
 
 # Back-end
 ## Dependencies
