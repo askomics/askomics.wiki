@@ -10,6 +10,7 @@
 3. [Developer documentation](https://github.com/askomics/askomics/wiki/Developer-documentation)
     - [Installation](https://github.com/askomics/askomics/wiki/Developer-documentation#installation)
     - [Contributing](https://github.com/askomics/askomics/wiki/Developer-documentation#contributing)
+    - [API](https://github.com/askomics/askomics/wiki/Developer-documentation#api)
     - [Versioning](https://github.com/askomics/askomics/wiki/Developer-documentation#versioning)
 
 
