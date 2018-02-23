@@ -14,7 +14,7 @@ Keep an eye on the [AskOmics website](https://askomics.github.io) to be up to da
     - [Import AskOmics SPARQL Endpoint](https://github.com/askomics/askomics/wiki/Usage#import-askomics-endpoint)
     - [Import SPARQL Endpoint](https://github.com/askomics/askomics/wiki/Usage#import-external-endpoint)
     - [Connect with a Galaxy account](https://github.com/askomics/askomics/wiki/Usage#connect-with-a-galaxy-accouont)
-3. [Developer documentation](https://github.com/askomics/askomics/wiki/Developper-documentation)
+3. [Developer documentation](https://github.com/askomics/askomics/wiki/Developer-documentation)
     - [Installation](https://github.com/askomics/askomics/wiki/Developper-documentation#installation)
     - [Contributing](https://github.com/askomics/askomics/wiki/Developper-documentation#contributing)
     - [Versioning](https://github.com/askomics/askomics/wiki/Developper-documentation#versioning)
