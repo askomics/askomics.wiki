@@ -26,6 +26,9 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 | askomics.fdendpoint | URL to reach federation engine        |  *url* | http://localhost:4040/fedx |
 | askomics.hack_virtuoso |   attribut for SPARQLwrapper     |  *true or flase* | true |
 | askomics.upload_user_data_method |  data loading method. see [SPARQL 1.1 Update](https://www.w3.org/TR/sparql11-update/ )      | *insert or load*  |  load |
+|  |        |  |   |
+|  |        |  |   |
+|  |        |  |   |
 
 # Back-end
 ## Dependencies
