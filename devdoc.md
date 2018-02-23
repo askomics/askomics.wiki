@@ -26,9 +26,23 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 | askomics.fdendpoint | URL to reach federation engine        |  *url* | http://localhost:4040/fedx |
 | askomics.hack_virtuoso |   attribut for SPARQLwrapper     |  *true or flase* | true |
 | askomics.upload_user_data_method |  data loading method. see [SPARQL 1.1 Update](https://www.w3.org/TR/sparql11-update/ )      | *insert or load*  |  load |
+| askomics.max_content_size_to_update_database |        |  |   4000 |
+| askomics.graph |        |  |  urn:sparql:askomics |
+| askomics.users_graph  |        |  | urn:sparql:askomics:users  |
+| askomics.prefix |        |  |  http://www.semanticweb.org/irisa/ontologies/2016/1/igepp-ontology# |
+| askomics.display_setting |        |  | http://www.irisa.fr/dyliss/rdfVisualization/display  |
+| askomics.delete_method |        | *POST or DELETE* | DELETE  |
+| askomics.overview_lines_limit |        |  |  200 |
+| askomics.allowed_file_types |        |  [Type MIME](https://fr.wikipedia.org/wiki/Type_MIME) |  'application/octet-stream','text/turtle','text/plain','text/csv','text/tab-separated-values','text/fasta' |
+| askomics.upload_min_size  |        |  |  1 |
+| askomics.upload_max_size |        |  |  200000000 |
+| askomics.files_dir |        |  |  /tmp/askomics |
+| askomics.salt | Authentifiation       |  | AskOmics  |
 |  |        |  |   |
 |  |        |  |   |
 |  |        |  |   |
+|  |        |  |   |
+
 
 # Back-end
 ## Dependencies
