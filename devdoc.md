@@ -20,7 +20,7 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 ### Key defining in the ini file
 
 | Key  | Description           | Type | Sample value   |
-| ------------- |:----------------:| ----------:|---------------:|
+| ----------- |:----------------:| ----------:|-------------:|
 | askomics.endpoint| URL SPARQL endpoint to access to the Local RDF store  | *url* | http://localhost:8890/sparql |
 | askomics.updatepoint| URL Update protocole endpoint           |  *url* | http://localhost:8890/sparql |
 | askomics.fdendpoint | URL to reach federation engine        |  *url* | http://localhost:4040/fedx |
@@ -38,11 +38,16 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 | askomics.upload_max_size |        |  |  200000000 |
 | askomics.files_dir |        |  |  /tmp/askomics |
 | askomics.salt | Authentifiation       |  | AskOmics  |
-|  |        |  |   |
-|  |        |  |   |
-|  |        |  |   |
-|  |        |  |   |
-
+| askomics.proxy |        | *auto, custom, noproxy* | auto  |
+| askomics.proxy_http |   askomics.proxy with custom case    |  | http://www.example.com:3128/  |
+| askomics.proxy_https |        |  | https://www.example.com:3129/  |
+| askomics.proxy_username |        |  | username  |
+| askomics.proxy_password |        |  |  password |
+| askomics.smtp_host |        |  |   |
+| askomics.smtp_port |        |  |   |
+| askomics.smtp_login |        |  |   |
+| askomics.smtp_password |        |  |   |
+| askomics.smtp_starttls |        |  |   |
 
 # Back-end
 ## Dependencies
