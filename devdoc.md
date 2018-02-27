@@ -59,6 +59,125 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 
 ## Ontology and RDF vocabulary AskOmics using by the front-end 
 
+Askomics use a namespace which can be defined in the configuration ini file to defined :
+
+* relation and attribute for each entity
+* link each object with a view in the GUI
+
+All entity prefix can be personalized in the integration view (by default, the askomics.prefix is used).
+
+We list all possibility and Turlte transformation in this section 
+
+
+### Entity with attributes
+
+
+`
+@prefix : <http://www.semanticweb.org/user/ontologies/2018/1#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix rdfg: <http://www.w3.org/2004/03/trix/rdfg-1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix askomics: <http://www.semanticweb.org/askomics/ontologies/2018/1#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix faldo: <http://biohackathon.org/resource/faldo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@base <http://www.semanticweb.org/user/ontologies/2018/1#> .
+<http://www.semanticweb.org/user/ontologies/2018/1#> rdf:type owl:Ontology .
+
+#############
+#  Content  #
+#############
+
+<http://www.semanticweb.org/user/ontologies/2018/1#A> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+   rdfs:label "A"^^xsd:string ;
+   askomics:StringAtt "myNameIsA"^^xsd:string ;
+   askomics:NumericAtt 23.4 ;
+   askomics:CategoryAtt askomics:CAT1 ;
+   askomics:DateAtt "23-02-2018"^^xsd:dateTime .
+<http://www.semanticweb.org/user/ontologies/2018/1#B> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+   rdfs:label "B"^^xsd:string ;
+   askomics:StringAtt "myNameIsB"^^xsd:string ;
+   askomics:CategoryAtt askomics:CAT1 ;
+   askomics:DateAtt "21-03-2013"^^xsd:dateTime .
+<http://www.semanticweb.org/user/ontologies/2018/1#C> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+   rdfs:label "C"^^xsd:string ;
+   askomics:StringAtt "myNameIsC"^^xsd:string ;
+   askomics:NumericAtt 5 ;
+   askomics:CategoryAtt askomics:CAT1 ;
+   askomics:DateAtt "03-07-2011"^^xsd:dateTime .
+<http://www.semanticweb.org/user/ontologies/2018/1#D> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+   rdfs:label "D"^^xsd:string ;
+   askomics:StringAtt "myNameIsD"^^xsd:string ;
+   askomics:NumericAtt 2.2 ;
+   askomics:CategoryAtt askomics:CAT1 ;
+   askomics:DateAtt "28-08-2010"^^xsd:dateTime .
+
+#################
+#  Abstraction  #
+#################
+
+<http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> rdf:type owl:Class ;
+                                                             askomics:entity "true"^^xsd:boolean ;
+                                                             rdfs:label "MyEntity"^^xsd:string .
+
+<http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> askomics:prefixUri "http://www.semanticweb.org/user/ontologies/2018/1#"^^xsd:string .
+
+askomics:StringAtt askomics:attribute "true"^^xsd:boolean .
+askomics:StringAtt askomics:attributeOrder "1"^^xsd:decimal .
+askomics:StringAtt rdf:type owl:DatatypeProperty ;
+                   rdfs:label "StringAtt"^^xsd:string ;
+                   rdfs:domain <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+                   rdfs:range xsd:string .
+
+askomics:NumericAtt askomics:attribute "true"^^xsd:boolean .
+askomics:NumericAtt askomics:attributeOrder "2"^^xsd:decimal .
+askomics:NumericAtt rdf:type owl:DatatypeProperty ;
+                    rdfs:label "NumericAtt"^^xsd:string ;
+                    rdfs:domain <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+                    rdfs:range xsd:decimal .
+
+askomics:CategoryAtt askomics:attribute "true"^^xsd:boolean .
+askomics:CategoryAtt askomics:attributeOrder "3"^^xsd:decimal .
+askomics:CategoryAtt rdf:type owl:DatatypeProperty ;
+                     rdfs:label "CategoryAtt"^^xsd:string ;
+                     rdfs:domain <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+                     rdfs:range askomics:CategoryAttCategory .
+
+askomics:DateAtt askomics:attribute "true"^^xsd:boolean .
+askomics:DateAtt askomics:attributeOrder "4"^^xsd:decimal .
+askomics:DateAtt rdf:type owl:DatatypeProperty ;
+                 rdfs:label "DateAtt"^^xsd:string ;
+                 rdfs:domain <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
+                 rdfs:range xsd:dateTime .
+
+<http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> askomics:startPoint "true"^^xsd:boolean .
+
+
+######################
+#  Domain knowledge  #
+######################
+
+askomics:CategoryAttCategory askomics:category askomics:CAT1 .
+askomics:CAT1 rdf:type askomics:CategoryAtt ;
+      rdfs:label "CAT1"^^xsd:string .
+
+
+`
+
+### Positionable entity
+
+### Entity with relation
+
+###
+
+
+
+
+  
+
 
 # Front-end
 ## Dependencies
