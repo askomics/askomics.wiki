@@ -66,13 +66,10 @@ Askomics use a namespace which can be defined in the configuration ini file to d
 
 All entity prefix can be personalized in the integration view (by default, the askomics.prefix is used).
 
-We list all possibility and Turlte transformation in this section 
+We list all possibilities and Turtle transformation in this section 
 
-
-### Entity with attributes
-
-
-`
+### Generic header 
+```turtle
 @prefix : <http://www.semanticweb.org/user/ontologies/2018/1#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
@@ -86,11 +83,20 @@ We list all possibility and Turlte transformation in this section
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @base <http://www.semanticweb.org/user/ontologies/2018/1#> .
 <http://www.semanticweb.org/user/ontologies/2018/1#> rdf:type owl:Ontology .
+```
 
-#############
-#  Content  #
-#############
+### Entity with attributes
 
+| MyEntity  | StringAtt | NumericAtt | CategoryAtt   | DateAtt   |
+| --------- |:---------:| -------:|-------:|-------:|
+| A | myNameIsA  | 23.4 | CAT1 | 23-02-2018 |
+| B | myNameIsB	 |      | CAT1 | 21-03-2013 |
+| C | myNameIsC  | 5    | CAT1 | 03-07-2011 |
+| D | myNameIsD  | 2.2  | CAT1 | 28-08-2010 |
+
+#### Data generation
+
+```turtle
 <http://www.semanticweb.org/user/ontologies/2018/1#A> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
    rdfs:label "A"^^xsd:string ;
    askomics:StringAtt "myNameIsA"^^xsd:string ;
@@ -102,19 +108,10 @@ We list all possibility and Turlte transformation in this section
    askomics:StringAtt "myNameIsB"^^xsd:string ;
    askomics:CategoryAtt askomics:CAT1 ;
    askomics:DateAtt "21-03-2013"^^xsd:dateTime .
-<http://www.semanticweb.org/user/ontologies/2018/1#C> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
-   rdfs:label "C"^^xsd:string ;
-   askomics:StringAtt "myNameIsC"^^xsd:string ;
-   askomics:NumericAtt 5 ;
-   askomics:CategoryAtt askomics:CAT1 ;
-   askomics:DateAtt "03-07-2011"^^xsd:dateTime .
-<http://www.semanticweb.org/user/ontologies/2018/1#D> rdf:type <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> ;
-   rdfs:label "D"^^xsd:string ;
-   askomics:StringAtt "myNameIsD"^^xsd:string ;
-   askomics:NumericAtt 2.2 ;
-   askomics:CategoryAtt askomics:CAT1 ;
-   askomics:DateAtt "28-08-2010"^^xsd:dateTime .
+```
+#### Abstraction generation
 
+```turtle
 #################
 #  Abstraction  #
 #################
@@ -155,17 +152,11 @@ askomics:DateAtt rdf:type owl:DatatypeProperty ;
 
 <http://www.semanticweb.org/user/ontologies/2018/1#MyEntity> askomics:startPoint "true"^^xsd:boolean .
 
-
-######################
-#  Domain knowledge  #
-######################
-
 askomics:CategoryAttCategory askomics:category askomics:CAT1 .
 askomics:CAT1 rdf:type askomics:CategoryAtt ;
       rdfs:label "CAT1"^^xsd:string .
+```
 
-
-`
 
 ### Positionable entity
 
