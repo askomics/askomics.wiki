@@ -29,8 +29,8 @@ The command line `startAskomics.sh -t virtuoso -d dev` use the `development.virt
 | askomics.max_content_size_to_update_database |        |  |   4000 |
 | askomics.graph |        |  |  urn:sparql:askomics |
 | askomics.users_graph  |        |  | urn:sparql:askomics:users  |
-| askomics.prefix |        |  |  http://www.semanticweb.org/irisa/ontologies/2016/1/igepp-ontology# |
-| askomics.display_setting |        |  | http://www.irisa.fr/dyliss/rdfVisualization/display  |
+| askomics.prefix |        |  | http://www.semanticweb.org/user/ontologies/2018/1# |
+| askomics.namespace |        |  | http://www.semanticweb.org/askomics/ontologies/2018/1#  |
 | askomics.delete_method |        | *POST or DELETE* | DELETE  |
 | askomics.overview_lines_limit |        |  |  200 |
 | askomics.allowed_file_types |        |  [Type MIME](https://fr.wikipedia.org/wiki/Type_MIME) |  'application/octet-stream','text/turtle','text/plain','text/csv','text/tab-separated-values','text/fasta' |
