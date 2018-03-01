@@ -1,5 +1,7 @@
 # Software Architecture
 
+[[https://github.com/askomics/askomics/blob/federation/doc/img/asko_archi.png|alt=software architecture]]
+
 # Code Organization
   * ./askomics : back end/front end
   * ./configs  : configuration directory
