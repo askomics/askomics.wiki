@@ -30,6 +30,24 @@ All users can become administrators (action available in an administrator accoun
 
 ### BED Format
 
+### Local Gene Ontology
+
+To import the Gene ontology into Askomics
+
+1) go into your docker process 
+```
+docker exec -ti <idprocess docker> /bin/bash
+```
+2) import in virtuoso the owl geneontology file
+```
+curl -i --data-urlencode query="LOAD <http://purl.obolibrary.org/obo/go.owl> INTO GRAPH <urn:sparql:askomics:admin:go_ontology>" -H "Content-Type: application/sparql-query" -G http://localhost:8890/sparql
+```
+3) import the go_local.ttl file
+
+```
+go_local.ttl 
+```
+
 # Query your data
 
 # Connect with a Galaxy account
