@@ -19,9 +19,15 @@ The Administrator integrate data inside public or private graph.
 The first sign up of an AskOmics instance is the administrator AskOmics website. All other account registrations must be validated by the administrator (this one is notified by email).
 All users can become administrators (action available in an administrator account).
 
+### Sign up
+
+click on the "Sign up" link
+
 ![Sign Up AskOmics account](https://raw.githubusercontent.com/askomics/askomics/federation/static/Create_account_1.png)
 
+
 ![Fill field AskOmics account](https://raw.githubusercontent.com/askomics/askomics/federation/static/Create_account_2.png)
+
 # Upload your data
 
 ![Menu Upload of AskOmics](https://raw.githubusercontent.com/askomics/askomics/federation/static/menu_upload.png)
