@@ -21,7 +21,7 @@ All users can become administrators (action available in an administrator accoun
 
 ### Sign up
 
-click on the "Sign up" link
+Click on the right icone on the top menu and on the "Sign up" link.
 
 ![Sign Up AskOmics account](https://raw.githubusercontent.com/askomics/askomics/federation/static/Create_account_1.png)
 
