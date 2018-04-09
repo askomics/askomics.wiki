@@ -36,6 +36,8 @@ All users can become administrators (action available in an administrator accoun
 
 [Modules available on the repository](https://github.com/askomics/askomics/tree/federation/askomics/static/modules)
 
+Import the TTL file as classical TTL file on Askomics.
+
 ### Import a local Gene Ontology 
 
 To import the Gene ontology into Askomics (http://purl.obolibrary.org/obo/go.owl)
