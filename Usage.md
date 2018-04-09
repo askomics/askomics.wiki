@@ -21,6 +21,8 @@ All users can become administrators (action available in an administrator accoun
 
 # Upload your data
 
+![Menu Upload of AskOmics]( askomics/static/menu_upload.png )
+
 ## File type
 
 ### TSV/CSV Files
