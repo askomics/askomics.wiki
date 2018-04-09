@@ -30,6 +30,12 @@ All users can become administrators (action available in an administrator accoun
 
 ### BED Format
 
+## Module Management (remote sparql endpoint)
+
+### Modules available
+
+[Modules available on the repository](https://github.com/askomics/askomics/tree/federation/askomics/static/modules)
+
 ### Import a local Gene Ontology 
 
 To import the Gene ontology into Askomics (http://purl.obolibrary.org/obo/go.owl)
