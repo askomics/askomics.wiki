@@ -30,9 +30,9 @@ All users can become administrators (action available in an administrator accoun
 
 ### BED Format
 
-### Local Gene Ontology
+### Import a local Gene Ontology 
 
-To import the Gene ontology into Askomics
+To import the Gene ontology into Askomics (http://purl.obolibrary.org/obo/go.owl)
 
 1) go into your docker process 
 ```
@@ -42,11 +42,9 @@ docker exec -ti <idprocess docker> /bin/bash
 ```
 curl -i --data-urlencode query="LOAD <http://purl.obolibrary.org/obo/go.owl> INTO GRAPH <urn:sparql:askomics:admin:go_ontology>" -H "Content-Type: application/sparql-query" -G http://localhost:8890/sparql
 ```
-3) import the go_local.ttl file
+3) import the go_local.ttl file on askomics as a classic TTL file
 
-```
-go_local.ttl 
-```
+[go_local.ttl](https://raw.githubusercontent.com/askomics/askomics/federation/askomics/static/modules/go_local.ttl) 
 
 # Query your data
 
