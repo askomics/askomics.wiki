@@ -47,10 +47,11 @@ Askomics manage by a specific way the Gene Ontology information.
 1. check on the dataset view if the Module Gene Ontology is loaded ! (go.ttl or go_local.ttl).
 2. build your tsv file as this example
 
-| Gene  | Annotation | 
-| gene1 | GO:0000016 |
-| gene2 | GO:0000017 |
-...
+| Gene       |     Annotation     |
+| :------------ | :-------------: |
+| gene1       |     GO:0000016     | 
+| gene2     |   GO:0000017    | 
+
 
 An "Annotation" relation will be created. You can change name of each column.
 
