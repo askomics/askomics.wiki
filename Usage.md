@@ -71,7 +71,12 @@ To import the Gene ontology into Askomics (http://purl.obolibrary.org/obo/go.owl
 ```
 docker exec -ti <idprocess virtuoso docker> /bin/bash
 ```
-2) import in virtuoso the owl geneontology file
+2) check curl install
+on alpine
+```
+apk update && apk upgrade && apk add curl
+```
+3) import in virtuoso the owl geneontology file
 ```
 curl -i --data-urlencode query="LOAD <http://purl.obolibrary.org/obo/go.owl> INTO GRAPH <urn:sparql:askomics:admin:go_ontology>" -H "Content-Type: application/sparql-query" -G http://localhost:8890/sparql
 ```
