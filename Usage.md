@@ -67,9 +67,9 @@ Import the TTL file as classical TTL file on Askomics.
 
 To import the Gene ontology into Askomics (http://purl.obolibrary.org/obo/go.owl)
 
-1) go into your docker process 
+1) go into your virtuoso docker process 
 ```
-docker exec -ti <idprocess docker> /bin/bash
+docker exec -ti <idprocess virtuoso docker> /bin/bash
 ```
 2) import in virtuoso the owl geneontology file
 ```
